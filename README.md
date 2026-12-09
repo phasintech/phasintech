@@ -10,7 +10,7 @@ Space & Geospatial Engineering student at **KMITL** (Year 3) — I work where **
 ## 📌 Featured projects
 | Project | What it does |
 | --- | --- |
-| [Night Watch](https://github.com/phasintech/night-watch) | Finds broken highway streetlights from NASA nighttime satellite data (Python, changepoint detection, Streamlit) |
+| [Night Watch](https://github.com/phasintech/nightwatch-web) | Screens highways for likely streetlight outages using NASA nighttime satellite data (Python, Streamlit, folium) |
 | [CanSat Atmospheric Probe](https://github.com/phasintech/cansat-atmospheric-probe) | ESP32 + XBee telemetry to a LabVIEW ground station — team leader & electrical lead |
 | [CubeSat Strain Monitor](https://github.com/phasintech/cubesat-strain-monitor) | 1U CubeSat measuring structural strain with an INA122 amplifier |
 
