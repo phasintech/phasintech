@@ -1,4 +1,4 @@
-# Hi, I'm Phasin Techaerawan (Phasin) 👋
+# Hi, I'm Phasin Techaerawan (Proud) 👋
 
 Space & Geospatial Engineering student at **KMITL** (Year 3) — I work where **satellite data, maps and hardware** meet.
 
